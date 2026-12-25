@@ -40,6 +40,12 @@ class Defterler(unittest.TestCase):
                     compile(c.source, yol.name, "exec")
                     self.assertNotIn("error", [o.output_type for o in c.outputs])
 
+    def test_okuma_sayfasi(self):
+        sayfa = (KOK / "docs/index.html").read_text(encoding="utf-8")
+        self.assertEqual(sayfa, (KOK / "defterler.html").read_text(encoding="utf-8"))
+        for no in range(1, len(self.yollar) + 1):
+            self.assertIn(f'id="d{no}"', sayfa)
+
     def test_baglantilar(self):
         metin = (KOK / "README.md").read_text(encoding="utf8")
         for yol in self.yollar:

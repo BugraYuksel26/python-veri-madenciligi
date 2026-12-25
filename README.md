@@ -2,38 +2,38 @@
 
 **Buğra Yüksel** · Veri Madenciliği
 
+**[18 defteri tarayıcıda aç ↗](https://bugrayuksel26.github.io/python-veri-madenciligi/)** · [22 kiralama](https://bugrayuksel26.github.io/python-veri-madenciligi/#d4) · [90 günlük test](https://bugrayuksel26.github.io/python-veri-madenciligi/#d18)
+
 29 Ekim 2012’de sadece **22 bisiklet kiralaması** kayda geçmiş. 731 günü birlikte değerlendirdiğimde çeyrekler arası aralık (IQR) yöntemi hiçbir günü işaretlemedi. Sadece Ekim 2012’ye bakınca 29 ve 30 Ekim aykırı çıktı. Bu iki günü koruyup tahminlerin ne kadar saptığını son defterde inceledim.
 
 Caner Erden’in *Python ile Veri Madenciliği* kitabının 2. baskısındaki 13 bölümü, 18 Jupyter defterinde çalıştım. Veri temizleme, görselleştirme ve tahmin adımlarında aynı günlük kayıtları takip etmek mümkün.
 
-**[Çevrimdışı okuma sayfası](defterler.html)** · [22 kiralama](defterler/03a-dagilim.ipynb) · [90 günlük test](defterler/13b-yarin.ipynb)
-
-![İki yıllık kiralamalar ve ilk veri kontrolü](okuma.png)
+[![İki yıllık kiralamalar ve ilk veri kontrolü](okuma.png)](https://bugrayuksel26.github.io/python-veri-madenciligi/)
 
 ## Defterler
 
-GitHub üzerinden bir defterin adına tıklayarak kodu ve kayıtlı çıktıları okuyabilirsin. Tüm çalışmayı tarayıcıda gezmek için `defterler.html` dosyasını bilgisayarına indirip aç. Bu sayfa kayıtlı çıktıları gösterir. Hücreleri değiştirmek için Jupyter kullan.
+Başlıklara tıklayarak defterleri tarayıcıda açabilir, kodu gizleyip yalnızca grafikleri ve sonuçları inceleyebilirsin. Dosya indirmen veya Python kurman gerekmez. Son sütunda her defterin Jupyter dosyası var. Çevrimdışı okumak için `defterler.html` yeterli.
 
-| No | Defter | Konu | Kitapta sayfa |
-|---|---|---|---|
-| 01 | [Bir satır neyi sayıyor?](defterler/01-ilk-kontrol.ipynb) | İlk kontrol | 1–26 |
-| 02a | [Süreyi ücrete çevirme](defterler/02a-ucret.ipynb) | Ücret hesabı | 27–44 |
-| 02b | [İstasyona geri dönen bisikletler](defterler/02b-kayit.ipynb) | İade kayıtları | 44–57 |
-| 03a | [22 kiralama bir kayıt hatası mı?](defterler/03a-dagilim.ipynb) | Aykırı günler | 59–69, 82–103 |
-| 03b | [Aynı oran, farklı yoğunluk](defterler/03b-benzerlik.ipynb) | Benzerlik | 69–81, 98–103 |
-| 04 | [Haftaları aynı hizaya getirmek](defterler/04-diziler.ipynb) | NumPy dizileri | 105–122 |
-| 05a | [İş gününde kim bisiklete biniyor?](defterler/05a-tablolar.ipynb) | Grup ortalamaları | 123–140 |
-| 05b | [Birleştirme sırasında kaybolan günler](defterler/05b-aktarim.ipynb) | CSV ve Excel | 132–144 |
-| 06 | [İki yılın kiralama takvimi](defterler/06-grafikler.ipynb) | Görselleştirme | 145–188 |
-| 07 | [Eğitim ile test arasındaki sınır](defterler/07-model-kontrolu.ipynb) | Model seçimi | 189–218 |
-| 08a | [Bir birim reklamın karşılığı](defterler/08a-dogru.ipynb) | En küçük kareler | 219–233 |
-| 08b | [Sıcaklık tek başına yeter mi?](defterler/08b-coklu-regresyon.ipynb) | Çoklu regresyon | 233–248 |
-| 09 | [Yoğun bir günü tanımak](defterler/09-lojistik.ipynb) | Lojistik regresyon | 249–259 |
-| 10 | [Golf kararını hangi soru ayırıyor?](defterler/10-agac.ipynb) | Karar ağacı | 261–292 |
-| 11 | [Küme sayısını etiketsiz seçmek](defterler/11-kumeler.ipynb) | K-Means | 293–302 |
-| 12 | [Çay ve süt alanlar kahve de alıyor mu?](defterler/12-sepet.ipynb) | Sepet analizi | 303–310 |
-| 13a | [Yoğun gün uyarısı hangi modele bırakılır?](defterler/13a-yogun-gun.ipynb) | Yoğun gün uyarısı | 311–316 |
-| 13b | [Yarın kaç bisiklet kiralanır?](defterler/13b-yarin.ipynb) | Yarının talebi | 316–322 |
+| No | Defter | Konu | Kitapta sayfa | Kaynak |
+|---|---|---|---|---|
+| 01 | [Bir satır neyi sayıyor?](https://bugrayuksel26.github.io/python-veri-madenciligi/#d1) | İlk kontrol | 1–26 | [Kod](defterler/01-ilk-kontrol.ipynb) |
+| 02a | [Süreyi ücrete çevirme](https://bugrayuksel26.github.io/python-veri-madenciligi/#d2) | Ücret hesabı | 27–44 | [Kod](defterler/02a-ucret.ipynb) |
+| 02b | [İstasyona geri dönen bisikletler](https://bugrayuksel26.github.io/python-veri-madenciligi/#d3) | İade kayıtları | 44–57 | [Kod](defterler/02b-kayit.ipynb) |
+| 03a | [22 kiralama bir kayıt hatası mı?](https://bugrayuksel26.github.io/python-veri-madenciligi/#d4) | Aykırı günler | 59–69, 82–103 | [Kod](defterler/03a-dagilim.ipynb) |
+| 03b | [Aynı oran, farklı yoğunluk](https://bugrayuksel26.github.io/python-veri-madenciligi/#d5) | Benzerlik | 69–81, 98–103 | [Kod](defterler/03b-benzerlik.ipynb) |
+| 04 | [Haftaları aynı hizaya getirmek](https://bugrayuksel26.github.io/python-veri-madenciligi/#d6) | NumPy dizileri | 105–122 | [Kod](defterler/04-diziler.ipynb) |
+| 05a | [İş gününde kim bisiklete biniyor?](https://bugrayuksel26.github.io/python-veri-madenciligi/#d7) | Grup ortalamaları | 123–140 | [Kod](defterler/05a-tablolar.ipynb) |
+| 05b | [Birleştirme sırasında kaybolan günler](https://bugrayuksel26.github.io/python-veri-madenciligi/#d8) | CSV ve Excel | 132–144 | [Kod](defterler/05b-aktarim.ipynb) |
+| 06 | [İki yılın kiralama takvimi](https://bugrayuksel26.github.io/python-veri-madenciligi/#d9) | Görselleştirme | 145–188 | [Kod](defterler/06-grafikler.ipynb) |
+| 07 | [Eğitim ile test arasındaki sınır](https://bugrayuksel26.github.io/python-veri-madenciligi/#d10) | Model seçimi | 189–218 | [Kod](defterler/07-model-kontrolu.ipynb) |
+| 08a | [Bir birim reklamın karşılığı](https://bugrayuksel26.github.io/python-veri-madenciligi/#d11) | En küçük kareler | 219–233 | [Kod](defterler/08a-dogru.ipynb) |
+| 08b | [Sıcaklık tek başına yeter mi?](https://bugrayuksel26.github.io/python-veri-madenciligi/#d12) | Çoklu regresyon | 233–248 | [Kod](defterler/08b-coklu-regresyon.ipynb) |
+| 09 | [Yoğun bir günü tanımak](https://bugrayuksel26.github.io/python-veri-madenciligi/#d13) | Lojistik regresyon | 249–259 | [Kod](defterler/09-lojistik.ipynb) |
+| 10 | [Golf kararını hangi soru ayırıyor?](https://bugrayuksel26.github.io/python-veri-madenciligi/#d14) | Karar ağacı | 261–292 | [Kod](defterler/10-agac.ipynb) |
+| 11 | [Küme sayısını etiketsiz seçmek](https://bugrayuksel26.github.io/python-veri-madenciligi/#d15) | K-Means | 293–302 | [Kod](defterler/11-kumeler.ipynb) |
+| 12 | [Çay ve süt alanlar kahve de alıyor mu?](https://bugrayuksel26.github.io/python-veri-madenciligi/#d16) | Sepet analizi | 303–310 | [Kod](defterler/12-sepet.ipynb) |
+| 13a | [Yoğun gün uyarısı hangi modele bırakılır?](https://bugrayuksel26.github.io/python-veri-madenciligi/#d17) | Yoğun gün uyarısı | 311–316 | [Kod](defterler/13a-yogun-gun.ipynb) |
+| 13b | [Yarın kaç bisiklet kiralanır?](https://bugrayuksel26.github.io/python-veri-madenciligi/#d18) | Yarının talebi | 316–322 | [Kod](defterler/13b-yarin.ipynb) |
 
 ## Son 90 günde ne oldu?
 
